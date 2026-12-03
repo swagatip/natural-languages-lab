@@ -23,4 +23,4 @@ My initial TensorFlow/Keras attempt failed because `TFAutoModelForSeq2SeqLM` cou
 The `PromptEngg_*` notebooks retain most of the original code, while the other notebooks have been modified more substantially.
 
 #### 3. Flag for running on CPU
-In `TransferLearning_*` and `LoRA_FineTuning_*` tutorial, I have set the flag `USE_CPU` to run in CPU on a smaller scale, if it detects that GPU is not available.
+In `TransferLearning_*` and `LoRA_FineTuning_*` tutorial as well as `Chatbot_*` application, I have set the flag `USE_CPU` to run in CPU on a smaller scale, if it detects that GPU is not available.
