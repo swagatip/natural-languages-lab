@@ -12,3 +12,5 @@ huggingface_hub
 tqdm
 accelerate>=1.1.0
 rouge-score
+peft
+nltk
